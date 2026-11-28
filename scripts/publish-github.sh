@@ -53,10 +53,13 @@ echo "==> Публикую релиз ${RELEASE_TAG}"
 git tag -f "${RELEASE_TAG}" -m "Release ${RELEASE_TAG}"
 git push origin "${RELEASE_TAG}"
 
+# Не печатаем URL с токеном, если он попал в адрес remote
+SAFE_URL="${REPO_URL/\/\/[^@]*@/\/\/***@}"
+
 cat <<EOF
 
 Готово:
-  main      -> ${REPO_URL}
+  main      -> ${SAFE_URL}
   релиз     -> ${RELEASE_TAG} (workflow .github/workflows/release.yml соберёт подписанный APK)
 
 Сборка пойдёт на https://github.com/${REPO_SLUG}/actions
