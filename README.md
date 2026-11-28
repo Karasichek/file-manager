@@ -1,5 +1,8 @@
 # Zalith File Manager
 
+[![CI](https://github.com/Karasichek/file-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/Karasichek/file-manager/actions/workflows/ci.yml)
+[![Release](https://github.com/Karasichek/file-manager/actions/workflows/release.yml/badge.svg)](https://github.com/Karasichek/file-manager/actions/workflows/release.yml)
+
 A standalone Android file manager built on top of the file manager that once lived inside
 [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2).
 
@@ -77,6 +80,41 @@ app/src/main/java/com/movtery/filemanager/
 └── viewmodel/               – BrowserViewModel: navigation, selection, operations
 ```
 
+## Continuous integration and releases
+
+Two GitHub Actions workflows are included:
+
+| Workflow | Trigger | What it does |
+|---|---|---|
+| `.github/workflows/ci.yml` | push / PR on `main` | installs the SDK, runs the unit tests, builds the debug APK and uploads it as an artifact |
+| `.github/workflows/release.yml` | tag `v*` (or manual dispatch) | restores the signing key from secrets, builds a **signed** release APK, verifies the signature with `apksigner` and publishes it as a GitHub Release |
+
+### Publishing a release
+
+```bash
+# one-time: create the signing key (kept out of git)
+./scripts/generate-signing-key.sh
+
+# one-time: push the code and upload the signing secrets
+export GH_TOKEN=<token with repo + workflow scopes>
+./scripts/publish-github.sh          # pushes main, sets secrets, tags v1.0.0
+
+# later, for a new version
+git tag v1.1.0 && git push origin v1.1.0
+```
+
+The workflow expects these repository secrets:
+
+| Secret | Meaning |
+|---|---|
+| `RELEASE_STORE_BASE64` | base64 of `release.keystore` |
+| `RELEASE_STORE_PASSWORD` | keystore password |
+| `RELEASE_KEY_ALIAS` | key alias (`zalith-filemanager`) |
+| `RELEASE_KEY_PASSWORD` | key password |
+
+> Keep a backup of the keystore outside the repository: losing it makes it impossible to ship an
+> update that installs over an already released version.
+
 ## Notes and limitations
 
 - Moving files across providers falls back to copy + delete when the provider does not implement a
@@ -87,5 +125,18 @@ app/src/main/java/com/movtery/filemanager/
 
 ## License
 
-GPL-3.0. The file manager core originates from ZalithLauncher2 by MovTery and contributors, so the
-same license is kept.
+**GPL-3.0-or-later.** The file manager core originates from
+[ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) by MovTery and contributors, so the
+same license is kept — the standalone implementation is a derivative work and has to stay compatible.
+
+Additional terms carried over from the upstream project (GPLv3 §7):
+
+1. When you distribute a modified version, you must change the name or the version number in a
+   reasonable way so that it differs from the original (GPLv3 §7(c)).
+2. You must not remove the copyright notices displayed by the program (GPLv3 §7(b)).
+3. The upstream "User Agreement" and "Privacy Policy" are proprietary legal documents of the launcher,
+   they are **not** part of the GPL-3.0 grant and only ship with official builds. This standalone
+   project contains none of them.
+
+Third-party libraries used here (AndroidX, Compose, Material3, documentfile, Kotlin standard library)
+are Apache-2.0 licensed and therefore compatible with GPL-3.0.
