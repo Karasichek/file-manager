@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">雷霆文件管理器</string>
+
+    <!-- 通用操作 -->
+    <string name="fm_action_back">返回</string>
+    <string name="fm_action_search">搜索</string>
+    <string name="fm_action_sort">排序</string>
+    <string name="fm_action_more">更多</string>
+    <string name="fm_action_refresh">刷新</string>
+    <string name="fm_action_toggle_hidden">切换隐藏文件</string>
+    <string name="fm_action_toggle_grid">切换网格视图</string>
+    <string name="fm_action_trash">回收站</string>
+    <string name="fm_action_roots">文件夹</string>
+    <string name="fm_action_new_folder">新建文件夹</string>
+    <string name="fm_action_copy">复制</string>
+    <string name="fm_action_cut">剪切</string>
+    <string name="fm_action_paste">粘贴</string>
+    <string name="fm_action_delete">删除</string>
+    <string name="fm_action_rename">重命名</string>
+    <string name="fm_action_properties">属性</string>
+    <string name="fm_action_share">分享</string>
+    <string name="fm_action_move_to">移动到…</string>
+    <string name="fm_action_clear_selection">取消选择</string>
+    <string name="fm_action_add_root">添加文件夹</string>
+    <string name="fm_action_remove_root">移除文件夹</string>
+    <string name="fm_action_create">创建</string>
+    <string name="fm_action_cancel">取消</string>
+    <string name="fm_action_close">关闭</string>
+    <string name="fm_action_choose_folder">选择文件夹</string>
+    <string name="fm_action_restore">恢复</string>
+    <string name="fm_action_purge">彻底删除</string>
+    <string name="fm_action_clear_trash">清空回收站</string>
+
+    <!-- 列表 -->
+    <string name="fm_empty_folder">此文件夹为空</string>
+    <string name="fm_entry_folder">文件夹</string>
+    <string name="fm_selection_count">已选择 %1$d 项</string>
+
+    <!-- 根目录 -->
+    <string name="fm_roots_title">文件夹</string>
+    <string name="fm_roots_empty_title">暂无文件夹</string>
+    <string name="fm_roots_empty_hint">点击 + 授予存储文件夹访问权限。</string>
+
+    <!-- 搜索 -->
+    <string name="fm_search_results">“%1$s”的搜索结果</string>
+    <string name="fm_search_empty">未找到任何内容</string>
+
+    <!-- 回收站 -->
+    <string name="fm_trash_title">回收站</string>
+    <string name="fm_trash_empty">回收站为空</string>
+    <string name="fm_trash_item_info">%1$s · %2$s</string>
+
+    <!-- 对话框 -->
+    <string name="fm_dialog_new_folder">新建文件夹</string>
+    <string name="fm_dialog_rename">重命名</string>
+    <string name="fm_dialog_delete_title">移至回收站？</string>
+    <string name="fm_dialog_delete_message">将把 %1$d 个项目移至回收站，稍后可以恢复。</string>
+    <string name="fm_dialog_properties">属性</string>
+    <string name="fm_dialog_search">按名称搜索</string>
+    <string name="fm_dialog_move_to">移动到其他文件夹</string>
+    <string name="fm_dialog_move_to_message">为“%1$s”选择目标文件夹。</string>
+
+    <string name="fm_hint_folder_name">文件夹名称</string>
+    <string name="fm_hint_file_name">文件名称</string>
+    <string name="fm_hint_search">文件名称</string>
+
+    <!-- 属性 -->
+    <string name="fm_props_name">名称</string>
+    <string name="fm_props_type">类型</string>
+    <string name="fm_props_size">大小</string>
+    <string name="fm_props_folder_size">—</string>
+    <string name="fm_props_modified">修改时间</string>
+    <string name="fm_props_mime">MIME 类型</string>
+    <string name="fm_props_path">位置</string>
+    <string name="fm_props_flags">标志</string>
+    <string name="fm_props_unknown">未知</string>
+    <string name="fm_props_readable">可读</string>
+    <string name="fm_props_writable">可写</string>
+    <string name="fm_props_deletable">可删除</string>
+    <string name="fm_props_not_deletable">不可删除</string>
+
+    <!-- 排序 -->
+    <string name="fm_sort_title">排序与显示</string>
+    <string name="fm_sort_by_name">名称</string>
+    <string name="fm_sort_by_size">大小</string>
+    <string name="fm_sort_by_modified">修改时间</string>
+    <string name="fm_sort_ascending">升序</string>
+    <string name="fm_sort_folders_first">文件夹优先</string>
+    <string name="fm_show_hidden">显示隐藏文件</string>
+    <string name="fm_grid_mode">网格视图</string>
+
+    <!-- 进度 -->
+    <string name="fm_progress_deleting">正在移至回收站…</string>
+    <string name="fm_progress_pasting">正在粘贴…</string>
+    <string name="fm_progress_moving">正在移动…</string>
+
+    <!-- 提示 -->
+    <string name="fm_message_deleted">已将 %1$d 个项目移至回收站</string>
+    <string name="fm_message_deleted_partial">已将 %1$d 个项目移至回收站，%2$d 个失败</string>
+    <string name="fm_message_copied">已复制 %1$d 个项目</string>
+    <string name="fm_message_cut">已剪切 %1$d 个项目</string>
+    <string name="fm_message_pasted">已粘贴 %2$d 个项目中的 %1$d 个</string>
+    <string name="fm_message_moved">移动成功</string>
+    <string name="fm_message_restored">已恢复</string>
+    <string name="fm_message_trash_cleared">回收站已清空</string>
+
+    <string name="fm_error_permission">无权访问该文件夹</string>
+    <string name="fm_error_create_folder">无法创建文件夹</string>
+    <string name="fm_error_rename">无法重命名该项目</string>
+    <string name="fm_error_invalid_name">文件名无效</string>
+    <string name="fm_error_unknown">操作失败</string>
+    <string name="fm_error_move">无法移动该项目</string>
+    <string name="fm_error_restore">无法恢复该项目</string>
+</resources>

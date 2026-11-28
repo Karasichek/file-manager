@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zalith File Manager</string>
+
+    <!-- Общие действия -->
+    <string name="fm_action_back">Назад</string>
+    <string name="fm_action_search">Поиск</string>
+    <string name="fm_action_sort">Сортировка</string>
+    <string name="fm_action_more">Ещё</string>
+    <string name="fm_action_refresh">Обновить</string>
+    <string name="fm_action_toggle_hidden">Скрытые файлы</string>
+    <string name="fm_action_toggle_grid">Вид сеткой</string>
+    <string name="fm_action_trash">Корзина</string>
+    <string name="fm_action_roots">Папки</string>
+    <string name="fm_action_new_folder">Новая папка</string>
+    <string name="fm_action_copy">Копировать</string>
+    <string name="fm_action_cut">Вырезать</string>
+    <string name="fm_action_paste">Вставить</string>
+    <string name="fm_action_delete">Удалить</string>
+    <string name="fm_action_rename">Переименовать</string>
+    <string name="fm_action_properties">Свойства</string>
+    <string name="fm_action_share">Поделиться</string>
+    <string name="fm_action_move_to">Переместить в…</string>
+    <string name="fm_action_clear_selection">Снять выделение</string>
+    <string name="fm_action_add_root">Добавить папку</string>
+    <string name="fm_action_remove_root">Убрать папку</string>
+    <string name="fm_action_create">Создать</string>
+    <string name="fm_action_cancel">Отмена</string>
+    <string name="fm_action_close">Закрыть</string>
+    <string name="fm_action_choose_folder">Выберите папку</string>
+    <string name="fm_action_restore">Восстановить</string>
+    <string name="fm_action_purge">Удалить безвозвратно</string>
+    <string name="fm_action_clear_trash">Очистить корзину</string>
+
+    <!-- Список -->
+    <string name="fm_empty_folder">Эта папка пуста</string>
+    <string name="fm_entry_folder">Папка</string>
+    <string name="fm_selection_count">Выбрано: %1$d</string>
+
+    <!-- Корневые папки -->
+    <string name="fm_roots_title">Папки</string>
+    <string name="fm_roots_empty_title">Папок пока нет</string>
+    <string name="fm_roots_empty_hint">Нажмите +, чтобы предоставить доступ к папке памяти.</string>
+
+    <!-- Поиск -->
+    <string name="fm_search_results">Результаты по запросу «%1$s»</string>
+    <string name="fm_search_empty">Ничего не найдено</string>
+
+    <!-- Корзина -->
+    <string name="fm_trash_title">Корзина</string>
+    <string name="fm_trash_empty">Корзина пуста</string>
+    <string name="fm_trash_item_info">%1$s · %2$s</string>
+
+    <!-- Диалоги -->
+    <string name="fm_dialog_new_folder">Новая папка</string>
+    <string name="fm_dialog_rename">Переименовать</string>
+    <string name="fm_dialog_delete_title">Переместить в корзину?</string>
+    <string name="fm_dialog_delete_message">В корзину будет перемещено элементов: %1$d. Позже их можно восстановить.</string>
+    <string name="fm_dialog_properties">Свойства</string>
+    <string name="fm_dialog_search">Поиск по имени</string>
+    <string name="fm_dialog_move_to">Переместить в другую папку</string>
+    <string name="fm_dialog_move_to_message">Выберите папку назначения для «%1$s».</string>
+
+    <string name="fm_hint_folder_name">Имя папки</string>
+    <string name="fm_hint_file_name">Имя файла</string>
+    <string name="fm_hint_search">Имя файла</string>
+
+    <!-- Свойства -->
+    <string name="fm_props_name">Имя</string>
+    <string name="fm_props_type">Тип</string>
+    <string name="fm_props_size">Размер</string>
+    <string name="fm_props_folder_size">—</string>
+    <string name="fm_props_modified">Изменён</string>
+    <string name="fm_props_mime">MIME-тип</string>
+    <string name="fm_props_path">Расположение</string>
+    <string name="fm_props_flags">Флаги</string>
+    <string name="fm_props_unknown">Неизвестно</string>
+    <string name="fm_props_readable">Доступно для чтения</string>
+    <string name="fm_props_writable">Доступно для записи</string>
+    <string name="fm_props_deletable">Можно удалить</string>
+    <string name="fm_props_not_deletable">Нельзя удалить</string>
+
+    <!-- Сортировка -->
+    <string name="fm_sort_title">Сортировка и отображение</string>
+    <string name="fm_sort_by_name">Имя</string>
+    <string name="fm_sort_by_size">Размер</string>
+    <string name="fm_sort_by_modified">Изменён</string>
+    <string name="fm_sort_ascending">По возрастанию</string>
+    <string name="fm_sort_folders_first">Сначала папки</string>
+    <string name="fm_show_hidden">Показать скрытые файлы</string>
+    <string name="fm_grid_mode">Вид сеткой</string>
+
+    <!-- Прогресс -->
+    <string name="fm_progress_deleting">Перемещение в корзину…</string>
+    <string name="fm_progress_pasting">Вставка…</string>
+    <string name="fm_progress_moving">Перемещение…</string>
+
+    <!-- Сообщения -->
+    <string name="fm_message_deleted">В корзину перемещено элементов: %1$d</string>
+    <string name="fm_message_deleted_partial">В корзину перемещено элементов: %1$d, с ошибкой: %2$d</string>
+    <string name="fm_message_copied">Скопировано элементов: %1$d</string>
+    <string name="fm_message_cut">Вырезано элементов: %1$d</string>
+    <string name="fm_message_pasted">Вставлено %1$d из %2$d элементов</string>
+    <string name="fm_message_moved">Перемещение выполнено</string>
+    <string name="fm_message_restored">Восстановлено</string>
+    <string name="fm_message_trash_cleared">Корзина очищена</string>
+
+    <string name="fm_error_permission">Нет доступа к этой папке</string>
+    <string name="fm_error_create_folder">Не удалось создать папку</string>
+    <string name="fm_error_rename">Не удалось переименовать элемент</string>
+    <string name="fm_error_invalid_name">Недопустимое имя файла</string>
+    <string name="fm_error_unknown">Операция не выполнена</string>
+    <string name="fm_error_move">Не удалось переместить элемент</string>
+    <string name="fm_error_restore">Не удалось восстановить элемент</string>
+</resources>
